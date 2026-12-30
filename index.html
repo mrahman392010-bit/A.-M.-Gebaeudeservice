@@ -1,0 +1,2864 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A. M. Gebäudeservice | Reinigungsdienst für Privat & Büros in Freiburg</title>
+  <meta name="description" content="A. M. Gebäudeservice in Freiburg im Breisgau & Umgebung (ca. 50 km) – Für Privatkunden & Büros: Bad & WC, Fenster, Küche, Geschirrspüler, Tische & Möbel, Staubsaugen, Wischmop, Treppenhaus, Müllentsorgung & mehr nach Absprache. Kontakt per WhatsApp oder E-Mail." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --navy: #0b2545;
+      --navy-light: #13315c;
+      --primary: #0284c7;
+      --primary-hover: #0369a1;
+      --accent: #0ea5e9;
+      --mint: #10b981;
+      --whatsapp: #25d366;
+      --whatsapp-dark: #1ebe57;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-soft: #f0f9ff;
+      --text: #1e293b;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --shadow-sm: 0 2px 8px rgba(11, 37, 69, 0.05);
+      --shadow-md: 0 10px 30px rgba(11, 37, 69, 0.08);
+      --shadow-lg: 0 20px 50px rgba(11, 37, 69, 0.12);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: var(--text);
+      background-color: var(--bg);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: var(--navy);
+      color: #e2e8f0;
+      font-size: 0.85rem;
+      padding: 8px 0;
+    }
+
+    .topbar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .topbar-items {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .topbar-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .topbar-item a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    .badge-247 {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(16, 185, 129, 0.18);
+      color: #6ee7b7;
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.8rem;
+    }
+
+    .pulse-dot {
+      width: 7px;
+      height: 7px;
+      background: #34d399;
+      border-radius: 50%;
+      animation: pulse 1.8s infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(52, 211, 153, 0.7); }
+      70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(52, 211, 153, 0); }
+      100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(52, 211, 153, 0); }
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 74px;
+      gap: 18px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--navy);
+      letter-spacing: -0.02em;
+    }
+
+    .logo-icon {
+      width: 42px;
+      height: 42px;
+      background: linear-gradient(135deg, var(--primary), var(--navy));
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      color: white;
+      flex-shrink: 0;
+    }
+
+    .logo span {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 24px;
+    }
+
+    nav a {
+      font-weight: 600;
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      transition: var(--transition);
+    }
+
+    nav a:hover { color: var(--primary); }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      border: none;
+      transition: var(--transition);
+      font-family: inherit;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: white;
+      box-shadow: 0 6px 18px rgba(2, 132, 199, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-whatsapp {
+      background: var(--whatsapp);
+      color: white;
+      box-shadow: 0 6px 18px rgba(37, 211, 102, 0.25);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--whatsapp-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: white;
+      color: var(--navy);
+      border: 1.5px solid var(--border);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--surface-soft);
+    }
+
+    .btn-sm { padding: 9px 15px; font-size: 0.88rem; }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px;
+      cursor: pointer;
+      color: var(--navy);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 74px;
+      background: radial-gradient(circle at top right, #e0f2fe 0%, #f8fafc 58%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.12fr 0.88fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: white;
+      border: 1px solid #bae6fd;
+      color: var(--primary-hover);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 4vw, 3.15rem);
+      line-height: 1.14;
+      color: var(--navy);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span { color: var(--primary); }
+
+    .hero p {
+      font-size: 1.07rem;
+      color: var(--text-muted);
+      margin-bottom: 26px;
+      max-width: 580px;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 28px;
+    }
+
+    .hero-trust {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .trust-item strong {
+      display: block;
+      font-size: 1.18rem;
+      color: var(--navy);
+      font-weight: 800;
+    }
+
+    .trust-item span { font-size: 0.84rem; color: var(--text-muted); }
+
+    .hero-card {
+      background: white;
+      border-radius: 22px;
+      padding: 26px;
+      box-shadow: var(--shadow-lg);
+      border: 1px solid var(--border);
+    }
+
+    .hero-card-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-card-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--surface-soft);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .checklist {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .checklist li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.91rem;
+      font-weight: 500;
+    }
+
+    .checklist svg {
+      color: var(--mint);
+      flex-shrink: 0;
+      margin-top: 3px;
+    }
+
+    .direct-contact-box {
+      background: var(--navy);
+      color: white;
+      padding: 16px 18px;
+      border-radius: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .direct-contact-box small {
+      color: #93c5fd;
+      font-size: 0.76rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .direct-contact-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Sections */
+    section { padding: 76px 0; }
+
+    .section-header {
+      text-align: center;
+      max-width: 740px;
+      margin: 0 auto 44px;
+    }
+
+    .section-label {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--primary);
+      background: #e0f2fe;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      color: var(--navy);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    .section-header p { color: var(--text-muted); font-size: 1.02rem; }
+
+    /* Services */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .service-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: #bae6fd;
+    }
+
+    .service-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 14px;
+      background: var(--surface-soft);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
+    }
+
+    .service-card h3 {
+      font-size: 1.14rem;
+      color: var(--navy);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      color: var(--text-muted);
+      font-size: 0.93rem;
+      margin-bottom: 16px;
+      flex-grow: 1;
+    }
+
+    .service-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .service-tags span {
+      font-size: 0.77rem;
+      font-weight: 600;
+      background: #f1f5f9;
+      color: var(--text-muted);
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .custom-wish-banner {
+      margin-top: 28px;
+      background: linear-gradient(135deg, var(--navy), var(--navy-light));
+      color: white;
+      border-radius: var(--radius);
+      padding: 26px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .custom-wish-banner h3 { font-size: 1.2rem; margin-bottom: 4px; }
+    .custom-wish-banner p { color: #cbd5e1; font-size: 0.95rem; max-width: 680px; }
+
+    /* ================================
+       VORHER / NACHHER SLIDER SECTION
+       ================================ */
+    .ba-section {
+      background: white;
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .ba-tabs {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 26px;
+    }
+
+    .ba-tab {
+      padding: 10px 20px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      font-family: inherit;
+      transition: var(--transition);
+    }
+
+    .ba-tab.active {
+      background: var(--navy);
+      color: white;
+      border-color: var(--navy);
+    }
+
+    .ba-wrapper { max-width: 880px; margin: 0 auto; }
+
+    .ba-stage {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 2px solid var(--border);
+      box-shadow: var(--shadow-lg);
+      user-select: none;
+      touch-action: pan-y;
+      cursor: ew-resize;
+      background: #e2e8f0;
+      --pos: 50%;
+    }
+
+    .ba-stage canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .ba-dirty-layer {
+      position: absolute;
+      inset: 0;
+      clip-path: inset(0 calc(100% - var(--pos)) 0 0);
+    }
+
+    .ba-divider {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: var(--pos);
+      width: 4px;
+      background: white;
+      transform: translateX(-50%);
+      box-shadow: 0 0 14px rgba(0, 0, 0, 0.4);
+      pointer-events: none;
+      z-index: 5;
+    }
+
+    .ba-handle {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: white;
+      border: 3px solid white;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.35);
+      display: grid;
+      place-items: center;
+    }
+
+    .ba-label {
+      position: absolute;
+      top: 14px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      z-index: 4;
+      pointer-events: none;
+    }
+
+    .ba-label-before { left: 14px; background: rgba(15, 23, 42, 0.84); color: #fca5a5; }
+    .ba-label-after { right: 14px; background: rgba(16, 185, 129, 0.94); color: white; }
+
+    .ba-caption {
+      text-align: center;
+      margin-top: 14px;
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    /* ================================
+       INTERAKTIVES PUTZ-SPIEL
+       ================================ */
+    .play-section {
+      background: linear-gradient(180deg, #f0f9ff 0%, #f8fafc 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .tool-tray {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .tool-btn {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      padding: 12px 18px;
+      border-radius: 16px;
+      background: white;
+      border: 2px solid var(--border);
+      cursor: grab;
+      transition: var(--transition);
+      box-shadow: var(--shadow-sm);
+      user-select: none;
+      touch-action: none;
+      font-family: inherit;
+      text-align: left;
+    }
+
+    .tool-btn:hover { border-color: var(--accent); transform: translateY(-2px); }
+
+    .tool-btn.active {
+      border-color: var(--primary);
+      background: #e0f2fe;
+      box-shadow: 0 8px 20px rgba(2, 132, 199, 0.2);
+    }
+
+    .tool-emoji {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .tool-btn.active .tool-emoji { background: white; }
+    .tool-info strong { display: block; color: var(--navy); font-size: 0.96rem; }
+    .tool-info span { font-size: 0.8rem; color: var(--text-muted); font-weight: 600; }
+
+    .play-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .clean-card {
+      background: white;
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      padding: 18px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .clean-card.wide-card {
+      grid-column: 1 / -1;
+      max-width: 860px;
+      width: 100%;
+      justify-self: center;
+    }
+
+    .clean-card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      gap: 8px;
+    }
+
+    .clean-card-head h3 { font-size: 1.06rem; color: var(--navy); }
+
+    .clean-target-pill {
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      color: var(--text-muted);
+    }
+
+    .canvas-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1.5px solid var(--border);
+      touch-action: none;
+      user-select: none;
+      cursor: crosshair;
+      background: #f8fafc;
+    }
+
+    .wide-card .canvas-box { aspect-ratio: 16 / 9; }
+
+    .canvas-box canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .wrong-tool-toast {
+      position: absolute;
+      left: 50%;
+      bottom: 12px;
+      transform: translateX(-50%) translateY(12px);
+      background: rgba(15, 23, 42, 0.92);
+      color: #fde68a;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      white-space: nowrap;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.22s ease;
+      z-index: 10;
+    }
+
+    .wrong-tool-toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    .done-banner {
+      position: absolute;
+      inset: 0;
+      background: rgba(16, 185, 129, 0.10);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+      padding: 16px;
+      pointer-events: none;
+      z-index: 6;
+      animation: fadePop 0.35s ease;
+    }
+
+    .done-banner.show { display: flex; }
+
+    @keyframes fadePop {
+      from { opacity: 0; transform: scale(0.96); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .done-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--mint);
+      color: white;
+      padding: 8px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.9rem;
+      box-shadow: 0 8px 20px rgba(16, 185, 129, 0.45);
+    }
+
+    .clean-progress-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 14px;
+    }
+
+    .progress-track {
+      flex: 1;
+      height: 9px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--mint));
+      border-radius: 999px;
+      transition: width 0.15s ease;
+    }
+
+    .progress-pct {
+      font-size: 0.84rem;
+      font-weight: 800;
+      color: var(--navy);
+      min-width: 44px;
+      text-align: right;
+    }
+
+    .reset-btn {
+      margin-top: 10px;
+      align-self: flex-start;
+      background: none;
+      border: 1px solid var(--border);
+      padding: 5px 12px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .reset-btn:hover { border-color: var(--primary); color: var(--primary); }
+
+    .floating-tool {
+      position: fixed;
+      pointer-events: none;
+      z-index: 999;
+      transform: translate(-50%, -50%) scale(1.18);
+      filter: drop-shadow(0 8px 14px rgba(11, 37, 69, 0.35));
+      display: none;
+    }
+
+    .floating-tool.visible { display: block; }
+
+    /* Region */
+    .region-box {
+      background: var(--surface-soft);
+      border: 1px solid #bae6fd;
+      border-radius: 22px;
+      padding: 40px;
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .region-pills { display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .region-pill {
+      background: white;
+      border: 1px solid #bae6fd;
+      color: var(--navy);
+      padding: 8px 15px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .region-pill.main { background: var(--primary); color: white; border-color: var(--primary); }
+
+    /* Contact & Form */
+    .contact-section { background: white; border-top: 1px solid var(--border); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .contact-info-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 30px;
+    }
+
+    .contact-method {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 20px;
+      align-items: flex-start;
+    }
+
+    .contact-method-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      background: white;
+      border: 1px solid var(--border);
+      color: var(--primary);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .contact-method h4 { font-size: 0.88rem; color: var(--text-muted); font-weight: 600; }
+    .contact-method a, .contact-method p { font-size: 1.05rem; font-weight: 700; color: var(--navy); }
+    .contact-method a:hover { color: var(--primary); text-decoration: underline; }
+
+    .quote-form {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px;
+    }
+
+    .quote-form h3 { color: var(--navy); font-size: 1.35rem; margin-bottom: 6px; }
+    .quote-form > p { color: var(--text-muted); font-size: 0.94rem; margin-bottom: 20px; }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .form-group { margin-bottom: 14px; }
+
+    .form-group label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: white;
+    }
+
+    .service-checkboxes { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .chip-check { cursor: pointer; }
+    .chip-check input { display: none; }
+
+    .chip-check span {
+      display: inline-block;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: white;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: var(--transition);
+    }
+
+    .chip-check input:checked + span {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: white;
+    }
+
+    .form-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 8px;
+    }
+
+    /* Footer */
+    footer { background: var(--navy); color: #cbd5e1; padding: 50px 0 26px; }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1.2fr 0.9fr;
+      gap: 36px;
+      padding-bottom: 30px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    footer h4 { color: white; margin-bottom: 12px; }
+    footer ul { list-style: none; display: grid; gap: 7px; font-size: 0.89rem; }
+    footer a:hover { color: #ffffff; text-decoration: underline; }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: #94a3b8;
+    }
+
+    .legal-links { display: flex; gap: 18px; }
+
+    .legal-links button {
+      background: none;
+      border: none;
+      color: #94a3b8;
+      font-family: inherit;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+
+    .legal-links button:hover { color: white; text-decoration: underline; }
+
+    .floating-wa {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 90;
+      background: var(--whatsapp);
+      color: white;
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 8px 25px rgba(37, 211, 102, 0.45);
+      transition: var(--transition);
+    }
+
+    .floating-wa:hover { transform: scale(1.08); }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(11, 37, 69, 0.65);
+      backdrop-filter: blur(4px);
+      display: none;
+      place-items: center;
+      z-index: 200;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open { display: grid; }
+
+    .modal {
+      background: white;
+      border-radius: 18px;
+      max-width: 660px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 30px;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      background: var(--bg);
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1.1rem;
+    }
+
+    .modal h3 { color: var(--navy); margin-bottom: 12px; }
+    .modal p { font-size: 0.93rem; color: var(--text-muted); margin-bottom: 12px; }
+
+    @media (max-width: 992px) {
+      .hero-grid, .region-box, .contact-grid, .play-grid { grid-template-columns: 1fr; }
+      .wide-card .canvas-box { aspect-ratio: 4 / 3; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      nav ul, .nav-actions .btn-outline { display: none; }
+      .mobile-menu-btn { display: inline-flex; }
+      .mobile-nav-open nav ul {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 74px;
+        left: 0;
+        right: 0;
+        background: white;
+        padding: 20px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow-md);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .services-grid, .footer-grid, .form-row, .hero-trust, .form-actions { grid-template-columns: 1fr; }
+      .topbar { display: none; }
+      .hero { padding: 44px 0 56px; }
+      .region-box, .quote-form, .custom-wish-banner { padding: 22px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-items">
+        <span class="topbar-item">Freiburg im Breisgau & Umgebung (ca. 50 km)</span>
+        <span class="topbar-item">Für Privatkunden & Büros</span>
+        <span class="topbar-item">WhatsApp: <a href="https://wa.me/4917620282678" target="_blank" rel="noopener"><strong>0176 20282678</strong></a></span>
+        <span class="topbar-item">E-Mail: <a href="mailto:amgs@outlook.de"><strong>amgs@outlook.de</strong></a></span>
+      </div>
+      <div class="badge-247">
+        <span class="pulse-dot"></span>
+        Rund um die Uhr erreichbar & flexibel
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header id="header">
+    <div class="container nav-inner">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path d="M12 3l1.9 5.8a2 2 0 0 0 1.3 1.3L21 12l-5.8 1.9a2 2 0 0 0-1.3 1.3L12 21l-1.9-5.8a2 2 0 0 0-1.3-1.3L3 12l5.8-1.9a2 2 0 0 0 1.3-1.3L12 3z"/>
+          </svg>
+        </div>
+        <div>
+          A. M. Gebäudeservice
+          <span>Privat & Büros • Freiburg</span>
+        </div>
+      </a>
+
+      <nav>
+        <ul>
+          <li><a href="#leistungen">Was ich mache</a></li>
+          <li><a href="#vorher-nachher">Vorher / Nachher</a></li>
+          <li><a href="#ausprobieren">Selbst testen</a></li>
+          <li><a href="#einsatzgebiet">Einsatzgebiet</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="mailto:amgs@outlook.de" class="btn btn-outline btn-sm">E-Mail senden</a>
+        <a href="#kontakt" class="btn btn-primary btn-sm">Angebot anfragen</a>
+        <button class="mobile-menu-btn" aria-label="Menü öffnen" onclick="document.getElementById('header').classList.toggle('mobile-nav-open')">
+          <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="hero-badge">Für Privatkunden & Büros in Freiburg & Umgebung</div>
+        <h1>Sauberkeit bis ins Detail – <span>zuverlässig, gründlich & flexibel.</span></h1>
+        <p>
+          Bei <strong>A. M. Gebäudeservice</strong> übernehme ich die Reinigung für Wohnungen, Häuser und Büros: Bad & WC, Fenster, Spiegel, Küche, Geschirrspüler, Tische & Möbel, Böden, Teppiche und Treppenhaus – sowie weitere Aufgaben nach Absprache.
+        </p>
+
+        <div class="hero-cta">
+          <a href="#kontakt" class="btn btn-primary">Unverbindlich anfragen</a>
+          <a href="https://wa.me/4917620282678?text=Hallo%20A.%20M.%20Geb%C3%A4udeservice%2C%20ich%20m%C3%B6chte%20gerne%20ein%20unverbindliches%20Angebot%20anfragen." target="_blank" rel="noopener" class="btn btn-whatsapp">
+            Per WhatsApp schreiben
+          </a>
+          <a href="mailto:amgs@outlook.de?subject=Anfrage%20Geb%C3%A4udereinigung" class="btn btn-outline">
+            Per E-Mail schreiben
+          </a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-item">
+            <strong>Privat & Büros</strong>
+            <span>Wohnungen, Häuser & Arbeitsplätze</span>
+          </div>
+          <div class="trust-item">
+            <strong>Eigene Mittel</strong>
+            <span>Für Fenster, Bad & Oberflächen</span>
+          </div>
+          <div class="trust-item">
+            <strong>50 km Umkreis</strong>
+            <span>Freiburg & Umgebung</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-header">
+          <div class="hero-card-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <h3>Das übernehme ich für Sie</h3>
+            <p style="font-size:0.84rem; color:var(--text-muted); margin:0;">Für Privatkunden, Büros & mehr</p>
+          </div>
+        </div>
+
+        <ul class="checklist">
+          <li>
+            <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            <span><strong>Bad & WC:</strong> Klobrille, Wasserhahn, Waschbecken & Spiegel</span>
+          </li>
+          <li>
+            <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            <span><strong>Fenster:</strong> Saubere & streifenfreie Fensterreinigung</span>
+          </li>
+          <li>
+            <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            <span><strong>Küche & Geschirrspüler:</strong> Arbeitsplatte, Spüle & Geschirr sortiert einräumen</span>
+          </li>
+          <li>
+            <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            <span><strong>Möbel & Tische:</strong> Oberflächen in Wohnung & Büro abwischen</span>
+          </li>
+          <li>
+            <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            <span><strong>Böden, Teppiche & Treppenhaus:</strong> Staubsaugen & mit Wischmop wischen</span>
+          </li>
+          <li>
+            <svg width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+            <span><strong>Müll & weitere Hilfen:</strong> Müll entsorgen sowie andere Aufgaben nach Absprache</span>
+          </li>
+        </ul>
+
+        <div class="direct-contact-box">
+          <small>Unverbindliche Anfrage – direkt schriftlich senden:</small>
+          <div class="direct-contact-btns">
+            <a href="https://wa.me/4917620282678" target="_blank" rel="noopener" class="btn btn-whatsapp btn-sm" style="flex:1;">WhatsApp</a>
+            <a href="mailto:amgs@outlook.de" class="btn btn-primary btn-sm" style="flex:1;">amgs@outlook.de</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Leistungen -->
+  <section id="leistungen">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Meine Leistungen</span>
+        <h2>Was ich sauber für Sie mache</h2>
+        <p>Ob bei Ihnen zu Hause oder im Büro: Ich bringe passende Reinigungsmittel für Fenster, Bad und Oberflächen mit und arbeite gründlich und zuverlässig.</p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M7 21h10"/><path d="M12 21v-4"/><path d="M4 12h16a2 2 0 0 1-2 2v1a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5v-1a2 2 0 0 1-2-2z"/><path d="M12 3v6"/><path d="M9 6h6"/></svg>
+          </div>
+          <h3>Bad & WC sauber machen</h3>
+          <p>Hygienische Reinigung von Klobrille & WC, Wasserhahn und Waschbecken sowie streifenfreies Putzen der Spiegel.</p>
+          <div class="service-tags">
+            <span>Klobrille</span>
+            <span>Wasserhahn & Becken</span>
+            <span>Spiegel</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="12" y1="3" x2="12" y2="21"/></svg>
+          </div>
+          <h3>Fenster reinigen</h3>
+          <p>Gründliche Reinigung Ihrer Fenster mit professionellem Fensterreiniger für einen klaren, streifenfreien Durchblick.</p>
+          <div class="service-tags">
+            <span>Fenster</span>
+            <span>Streifenfrei</span>
+            <span>Eigene Mittel</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 10h18"/><path d="M5 10v9"/><path d="M19 10v9"/><path d="M4 6h16a1 1 0 0 1 1 1v3H3V7a1 1 0 0 1 1-1z"/></svg>
+          </div>
+          <h3>Möbel & Tische</h3>
+          <p>Sorgfältiges Abwischen von Tischen, Schreibtischen im Büro und weiteren Möbeln mit Oberflächen – staubfrei und sauber.</p>
+          <div class="service-tags">
+            <span>Tische & Schreibtische</span>
+            <span>Möbeloberflächen</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 15h3"/></svg>
+          </div>
+          <h3>Küche (Arbeitsplatte & Spüle)</h3>
+          <p>Sauberes Abwischen der Arbeitsplatte, des Spülbeckens, des Wasserhahns und der Küchenoberflächen für hygienische Frische.</p>
+          <div class="service-tags">
+            <span>Arbeitsplatte</span>
+            <span>Spülbecken</span>
+            <span>Privat & Teeküche</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="3" y1="8" x2="21" y2="8"/><path d="M8 13h8"/><path d="M10 17h4"/></svg>
+          </div>
+          <h3>Geschirrspüler ausräumen</h3>
+          <p>Teller, Besteck, Tassen und Gläser aus dem Geschirrspüler herausholen, ordentlich sortieren und genau dort hinlegen, wo es hingehört.</p>
+          <div class="service-tags">
+            <span>Teller & Besteck</span>
+            <span>Sortieren</span>
+            <span>Einräumen</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12h8"/><path d="M12 8v8"/></svg>
+          </div>
+          <h3>Staubsaugen</h3>
+          <p>Gründliches Absaugen von Teppichen und Böden in Wohnungen und Büros, damit Krümel, Staub und Flusen verschwinden.</p>
+          <div class="service-tags">
+            <span>Teppiche</span>
+            <span>Böden</span>
+            <span>Gründlich</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v12"/><path d="M6 14h12l-1.5 6h-9L6 14z"/></svg>
+          </div>
+          <h3>Boden wischen (Wischmop)</h3>
+          <p>Sauberes Wischen Ihrer Böden mit dem Wischmop – für spürbare Frische und einen gepflegten Boden ohne Fußabdrücke.</p>
+          <div class="service-tags">
+            <span>Wischmop</span>
+            <span>Böden</span>
+            <span>Streifenfrei</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 20h4v-4h4v-4h4v-4h4"/></svg>
+          </div>
+          <h3>Treppenhaus reinigen</h3>
+          <p>Sorgfältiges Fegen, Staubsaugen oder Wischen der Treppenstufen, Podeste und Handläufe für ein sauberes Treppenhaus.</p>
+          <div class="service-tags">
+            <span>Treppenstufen</span>
+            <span>Geländer</span>
+            <span>Hausflur</span>
+          </div>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon">
+            <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/></svg>
+          </div>
+          <h3>Müll entsorgen</h3>
+          <p>Zuverlässiges Leeren der Mülleimer und ordentliche Entsorgung des Mülls, damit alles rundum sauber hinterlassen wird.</p>
+          <div class="service-tags">
+            <span>Mülleimer leeren</span>
+            <span>Müll entsorgen</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="custom-wish-banner">
+        <div>
+          <h3>… und weitere Reinigungs- & Hilfsarbeiten nach Absprache!</h3>
+          <p>Sie haben noch etwas anderes zu reinigen oder brauchen im Haushalt bzw. Büro bei bestimmten Aufgaben Unterstützung? Nach kurzer Absprache übernehme ich gerne auch weitere passende Arbeiten – schreiben Sie mir einfach per WhatsApp oder E-Mail.</p>
+        </div>
+        <a href="#kontakt" class="btn btn-primary" style="background: var(--accent);">Jetzt anfragen</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Vorher / Nachher Slider -->
+  <section id="vorher-nachher" class="ba-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Vorher / Nachher</span>
+        <h2>Der Unterschied auf einen Blick</h2>
+        <p>Schieben Sie den blauen Regler nach links und rechts, um das Vorher- und Nachher-Ergebnis im Detail zu vergleichen.</p>
+      </div>
+
+      <div class="ba-tabs">
+        <button class="ba-tab active" onclick="setBaScene('bath', this)">1. Bad (Spiegel, Wasserhahn & Becken)</button>
+        <button class="ba-tab" onclick="setBaScene('window', this)">2. Fenster (Blick vom Garten ins Zimmer)</button>
+        <button class="ba-tab" onclick="setBaScene('room', this)">3. Tisch, Teppich & Boden</button>
+      </div>
+
+      <div class="ba-wrapper">
+        <div class="ba-stage" id="baStage">
+          <canvas id="baCleanCanvas"></canvas>
+          <div class="ba-dirty-layer" id="baDirtyLayer">
+            <canvas id="baDirtyCanvas"></canvas>
+          </div>
+          <span class="ba-label ba-label-before">Vorher</span>
+          <span class="ba-label ba-label-after">Nachher</span>
+          <div class="ba-divider">
+            <div class="ba-handle">
+              <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg>
+            </div>
+          </div>
+        </div>
+        <p class="ba-caption" id="baCaption">Bad: Kalk am Wasserhahn, Wasserflecken im Waschbecken & Spritzer auf dem Spiegel → blitzblank & glänzend (Wände bleiben sauber).</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interaktives Putz-Spiel -->
+  <section id="ausprobieren" class="play-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Interaktiv ausprobieren</span>
+        <h2>Selbst mit dem Finger sauber machen!</h2>
+        <p>Tippen Sie einen Gegenstand an (oder ziehen Sie ihn direkt auf das passende Bild) und fahren Sie über Tisch, Teppich, Boden oder das große Hausfenster – bis die Sauber-Symbole erscheinen!</p>
+      </div>
+
+      <!-- 4 Werkzeuge -->
+      <div class="tool-tray" id="toolTray">
+        <button class="tool-btn active" data-tool="spray" type="button">
+          <div class="tool-emoji">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
+              <rect x="12" y="13" width="12" height="19" rx="4" fill="#0ea5e9"/>
+              <rect x="15" y="7" width="6" height="6" rx="1" fill="#0369a1"/>
+              <path d="M13 7h11l3 3h-5v-1h-9V7z" fill="#0b2545"/>
+              <path d="M12 19h12v5H12z" fill="#e0f2fe"/>
+            </svg>
+          </div>
+          <div class="tool-info">
+            <strong>Möbel-Reiniger</strong>
+            <span>Für Tisch</span>
+          </div>
+        </button>
+
+        <button class="tool-btn" data-tool="vacuum" type="button">
+          <div class="tool-emoji">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
+              <ellipse cx="14" cy="24" rx="8" ry="6" fill="#334155"/>
+              <circle cx="10" cy="27" r="3.5" fill="#0ea5e9"/>
+              <path d="M19 21c3-4 4-9 6-14" stroke="#0b2545" stroke-width="3" stroke-linecap="round"/>
+              <rect x="22" y="25" width="10" height="4" rx="1.5" fill="#0284c7"/>
+              <path d="M25 7l2 18" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="tool-info">
+            <strong>Staubsauger</strong>
+            <span>Für Teppich</span>
+          </div>
+        </button>
+
+        <button class="tool-btn" data-tool="mop" type="button">
+          <div class="tool-emoji">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
+              <line x1="18" y1="3" x2="18" y2="23" stroke="#92400e" stroke-width="3" stroke-linecap="round"/>
+              <rect x="9" y="22" width="18" height="4" rx="2" fill="#0284c7"/>
+              <path d="M8 26h20l2 6H6l2-6z" fill="#bae6fd"/>
+              <line x1="12" y1="26" x2="11" y2="32" stroke="#0284c7" stroke-width="1.5"/>
+              <line x1="18" y1="26" x2="18" y2="32" stroke="#0284c7" stroke-width="1.5"/>
+              <line x1="24" y1="26" x2="25" y2="32" stroke="#0284c7" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="tool-info">
+            <strong>Wischmop</strong>
+            <span>Für Boden</span>
+          </div>
+        </button>
+
+        <button class="tool-btn" data-tool="window" type="button">
+          <div class="tool-emoji">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none">
+              <rect x="5" y="7" width="26" height="5" rx="2" fill="#0284c7"/>
+              <rect x="6" y="11" width="24" height="3" rx="1" fill="#0b2545"/>
+              <line x1="18" y1="14" x2="18" y2="30" stroke="#475569" stroke-width="4" stroke-linecap="round"/>
+              <line x1="18" y1="22" x2="18" y2="30" stroke="#0ea5e9" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="tool-info">
+            <strong>Fenster-Reiniger</strong>
+            <span>Für großes Fenster</span>
+          </div>
+        </button>
+      </div>
+
+      <!-- 4 Interaktive Flächen -->
+      <div class="play-grid">
+        <div class="clean-card" data-card="table">
+          <div class="clean-card-head">
+            <h3>1. Schmutziger Tisch</h3>
+            <span class="clean-target-pill">Möbel-Reiniger</span>
+          </div>
+          <div class="canvas-box" id="box-table" data-accepts="spray">
+            <canvas id="clean-table"></canvas>
+            <canvas id="dirty-table"></canvas>
+            <div class="wrong-tool-toast" id="toast-table">Nimm für den Tisch den Möbel-Reiniger!</div>
+            <div class="done-banner" id="done-table">
+              <span class="done-badge">
+                <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                Blitzblank sauber!
+              </span>
+            </div>
+          </div>
+          <div class="clean-progress-row">
+            <div class="progress-track"><div class="progress-fill" id="prog-table"></div></div>
+            <span class="progress-pct" id="pct-table">0%</span>
+          </div>
+          <button class="reset-btn" type="button" onclick="resetCleanCard('table')">Nochmal schmutzig machen</button>
+        </div>
+
+        <div class="clean-card" data-card="carpet">
+          <div class="clean-card-head">
+            <h3>2. Schmutziger Teppich</h3>
+            <span class="clean-target-pill">Staubsauger</span>
+          </div>
+          <div class="canvas-box" id="box-carpet" data-accepts="vacuum">
+            <canvas id="clean-carpet"></canvas>
+            <canvas id="dirty-carpet"></canvas>
+            <div class="wrong-tool-toast" id="toast-carpet">Nimm für den Teppich den Staubsauger!</div>
+            <div class="done-banner" id="done-carpet">
+              <span class="done-badge">
+                <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                Blitzblank sauber!
+              </span>
+            </div>
+          </div>
+          <div class="clean-progress-row">
+            <div class="progress-track"><div class="progress-fill" id="prog-carpet"></div></div>
+            <span class="progress-pct" id="pct-carpet">0%</span>
+          </div>
+          <button class="reset-btn" type="button" onclick="resetCleanCard('carpet')">Nochmal schmutzig machen</button>
+        </div>
+
+        <div class="clean-card" data-card="floor">
+          <div class="clean-card-head">
+            <h3>3. Schmutziger Boden</h3>
+            <span class="clean-target-pill">Wischmop</span>
+          </div>
+          <div class="canvas-box" id="box-floor" data-accepts="mop">
+            <canvas id="clean-floor"></canvas>
+            <canvas id="dirty-floor"></canvas>
+            <div class="wrong-tool-toast" id="toast-floor">Nimm für den Boden den Wischmop!</div>
+            <div class="done-banner" id="done-floor">
+              <span class="done-badge">
+                <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                Blitzblank sauber!
+              </span>
+            </div>
+          </div>
+          <div class="clean-progress-row">
+            <div class="progress-track"><div class="progress-fill" id="prog-floor"></div></div>
+            <span class="progress-pct" id="pct-floor">0%</span>
+          </div>
+          <button class="reset-btn" type="button" onclick="resetCleanCard('floor')">Nochmal schmutzig machen</button>
+        </div>
+
+        <!-- 4. Großes Fenster vom Garten aus nach innen geschaut -->
+        <div class="clean-card wide-card" data-card="window">
+          <div class="clean-card-head">
+            <h3>4. Großes Fenster (von außen aus dem Garten ins Zimmer geschaut)</h3>
+            <span class="clean-target-pill">Fenster-Reiniger</span>
+          </div>
+          <div class="canvas-box" id="box-window" data-accepts="window">
+            <canvas id="clean-window"></canvas>
+            <canvas id="dirty-window"></canvas>
+            <div class="wrong-tool-toast" id="toast-window">Nimm für das Fenster den Fenster-Reiniger!</div>
+            <div class="done-banner" id="done-window">
+              <span class="done-badge">
+                <svg width="17" height="17" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+                Kristallklar & sauber!
+              </span>
+            </div>
+          </div>
+          <div class="clean-progress-row">
+            <div class="progress-track"><div class="progress-fill" id="prog-window"></div></div>
+            <span class="progress-pct" id="pct-window">0%</span>
+          </div>
+          <button class="reset-btn" type="button" onclick="resetCleanCard('window')">Nochmal schmutzig machen</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Einsatzgebiet -->
+  <section id="einsatzgebiet">
+    <div class="container">
+      <div class="region-box">
+        <div>
+          <span class="section-label">Einsatzgebiet</span>
+          <h2 style="font-size: clamp(1.6rem, 2.8vw, 2.15rem); color: var(--navy); margin-bottom: 12px;">
+            Freiburg im Breisgau & Umgebung (ca. 50 km)
+          </h2>
+          <p style="color: var(--text-muted); margin-bottom: 20px;">
+            Ich bin für Privatkunden und Büros in Freiburg sowie im Umkreis von bis zu ca. 50 Kilometern zuverlässig und flexibel unterwegs.
+          </p>
+          <a href="#kontakt" class="btn btn-primary">Per WhatsApp oder E-Mail anfragen</a>
+        </div>
+
+        <div class="region-pills">
+          <span class="region-pill main">Freiburg im Breisgau</span>
+          <span class="region-pill">Gundelfingen</span>
+          <span class="region-pill">Emmendingen</span>
+          <span class="region-pill">Bad Krozingen</span>
+          <span class="region-pill">Kirchzarten</span>
+          <span class="region-pill">Waldkirch</span>
+          <span class="region-pill">Breisach am Rhein</span>
+          <span class="region-pill">Staufen im Breisgau</span>
+          <span class="region-pill">Müllheim</span>
+          <span class="region-pill">Denzlingen</span>
+          <span class="region-pill">March & Umkirch</span>
+          <span class="region-pill">Titisee-Neustadt</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section id="kontakt" class="contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Kontakt</span>
+        <h2>Unverbindliches Angebot anfordern</h2>
+        <p>Ob Privathaushalt oder Büro: Senden Sie mir Ihre Anfrage ganz bequem per <strong>WhatsApp</strong> oder per <strong>E-Mail</strong>.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card">
+          <h3 style="color: var(--navy); margin-bottom: 22px; font-size: 1.3rem;">Schriftlich direkt erreichen</h3>
+
+          <div class="contact-method">
+            <div class="contact-method-icon" style="color: var(--whatsapp);">
+              <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2z"/></svg>
+            </div>
+            <div>
+              <h4>WhatsApp</h4>
+              <a href="https://wa.me/4917620282678" target="_blank" rel="noopener">0176 20282678 (Per WhatsApp schreiben)</a>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-method-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <h4>E-Mail</h4>
+              <a href="mailto:amgs@outlook.de">amgs@outlook.de</a>
+            </div>
+          </div>
+
+          <div class="contact-method">
+            <div class="contact-method-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <h4>Erreichbarkeit</h4>
+              <p>Rund um die Uhr (flexible Termine)</p>
+            </div>
+          </div>
+
+          <div class="contact-method" style="margin-bottom: 0;">
+            <div class="contact-method-icon">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h4>Für wen & wo?</h4>
+              <p>Privatkunden & Büros • Freiburg & Umgebung (ca. 50 km)</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="quote-form" id="quoteForm" onsubmit="return false;">
+          <h3>Schnell-Anfrage per WhatsApp oder E-Mail</h3>
+          <p>Wählen Sie einfach an, was gemacht werden soll – und entscheiden Sie unten, ob Sie die Anfrage per WhatsApp oder per E-Mail an <strong>amgs@outlook.de</strong> senden möchten.</p>
+
+          <label style="display:block; font-size:0.86rem; font-weight:700; color:var(--navy); margin-bottom:8px;">Was soll gemacht werden?</label>
+          <div class="service-checkboxes">
+            <label class="chip-check"><input type="checkbox" name="service" value="Bad & WC (Klobrille, Becken, Hahn, Spiegel)"><span>Bad & WC / Spiegel</span></label>
+            <label class="chip-check"><input type="checkbox" name="service" value="Fenster reinigen"><span>Fenster</span></label>
+            <label class="chip-check"><input type="checkbox" name="service" value="Tische & Möbel abwischen"><span>Tische & Möbel</span></label>
+            <label class="chip-check"><input type="checkbox" name="service" value="Küche (Arbeitsplatte & Spüle)"><span>Küche</span></label>
+            <label class="chip-check"><input type="checkbox" name="service" value="Geschirrspüler ausräumen & sortieren"><span>Geschirrspüler</span></label>
+            <label class="chip-check"><input type="checkbox" name="service" value="Staubsaugen (Teppich/Boden)"><span>Staubsaugen</span></label>
+            <label class="chip-check"><input type="checkbox" name="service" value="Boden wischen (Wischmop)"><span>Boden wischen</span></label>
+            <label class="chip-check"><input type="checkbox" name="service" value="Treppenhaus reinigen"><span>Treppenhaus</span></label>
+            <label class="chip-check"><input type="checkbox" name="service" value="Müll entsorgen"><span>Müll entsorgen</span></label>
+            <label class="chip-check"><input type="checkbox" name="service" value="Weitere Aufgaben nach Absprache"><span>Sonstiges (nach Absprache)</span></label>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Ihr Name *</label>
+              <input type="text" id="name" placeholder="z. B. Max Mustermann" required />
+            </div>
+            <div class="form-group">
+              <label for="location">Ort / Stadtteil *</label>
+              <input type="text" id="location" placeholder="z. B. Freiburg" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="customerType">Wo wird gereinigt?</label>
+              <select id="customerType">
+                <option value="Privat (Wohnung / Haus)">Privat (Wohnung / Haus)</option>
+                <option value="Büro / Gewerbe">Büro / Gewerbe</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="frequency">Wie oft?</label>
+              <select id="frequency">
+                <option value="Einmalig">Einmalig</option>
+                <option value="Wöchentlich">Wöchentlich</option>
+                <option value="Alle 2 Wochen">Alle 2 Wochen</option>
+                <option value="Nach Absprache">Nach Absprache</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="details">Kurze Nachricht / Sonderwünsche (optional)</label>
+            <textarea id="details" rows="3" placeholder="z. B. Büro mit 4 Tischen, Küche, 1 Bad, 6 Fenster – oder weitere Aufgaben nach Absprache..."></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="button" class="btn btn-whatsapp" onclick="sendQuote('whatsapp')">
+              <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2z"/></svg>
+              Per WhatsApp senden
+            </button>
+            <button type="button" class="btn btn-primary" onclick="sendQuote('email')">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Per E-Mail senden
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>A. M. Gebäudeservice</h4>
+          <p style="font-size: 0.9rem; max-width: 340px;">
+            Zuverlässige und gründliche Reinigung für Privatkunden & Büros in Freiburg im Breisgau und Umgebung (ca. 50 km).
+          </p>
+        </div>
+
+        <div>
+          <h4>Leistungen</h4>
+          <ul>
+            <li><a href="#leistungen">Bad & WC (Klobrille, Becken, Hahn, Spiegel)</a></li>
+            <li><a href="#leistungen">Fenster reinigen & Möbel / Tische abwischen</a></li>
+            <li><a href="#leistungen">Küche & Geschirrspüler ausräumen / sortieren</a></li>
+            <li><a href="#leistungen">Staubsaugen, Boden wischen (Wischmop) & Treppenhaus</a></li>
+            <li><a href="#leistungen">Müll entsorgen & weiteres nach Absprache</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4>Kontakt</h4>
+          <ul>
+            <li>WhatsApp: <a href="https://wa.me/4917620282678" target="_blank" rel="noopener">0176 20282678</a></li>
+            <li>E-Mail: <a href="mailto:amgs@outlook.de">amgs@outlook.de</a></li>
+            <li>Bereich: Privatkunden & Büros</li>
+            <li>Einsatzgebiet: Freiburg & ca. 50 km Umgebung</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> A. M. Gebäudeservice.</span>
+        <div class="legal-links">
+          <button onclick="openModal('impressumModal')">Impressum</button>
+          <button onclick="openModal('datenschutzModal')">Datenschutz</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Dragged Tool Icon -->
+  <div class="floating-tool" id="floatingTool"></div>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/4917620282678?text=Hallo%20A.%20M.%20Geb%C3%A4udeservice%2C%20ich%20habe%20eine%20Anfrage." target="_blank" rel="noopener" class="floating-wa" aria-label="Per WhatsApp kontaktieren">
+    <svg width="26" height="26" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.516.078-1.172.109-1.891-.125-.438-.141-1-.328-1.719-.641-3.031-1.313-5-4.375-5.156-4.578-.156-.203-1.234-1.641-1.234-3.125s.781-2.219 1.063-2.516c.281-.297.609-.375.813-.375.203 0 .406.016.578.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.516-.156.188-.328.406-.469.547-.156.156-.328.328-.141.656.188.328.844 1.391 1.813 2.25 1.25 1.109 2.297 1.453 2.625 1.609.328.156.516.125.703-.094.188-.219.813-.953 1.031-1.281.219-.328.438-.266.734-.156.297.109 1.891.891 2.219 1.047.328.156.547.234.625.375.078.141.078.813-.172 1.516z"/></svg>
+  </a>
+
+  <!-- Impressum Modal -->
+  <div class="modal-backdrop" id="impressumModal" onclick="if(event.target === this) closeModal('impressumModal')">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('impressumModal')">×</button>
+      <h3>Impressum</h3>
+      <p><strong>Angaben gemäß § 5 DDG</strong></p>
+      <p>
+        A. M. Gebäudeservice<br />
+        Inhaber: Amin Muhammad<br />
+        Uferstraße 59<br />
+        79115 Freiburg im Breisgau
+      </p>
+      <p>
+        <strong>Kontakt:</strong><br />
+        E-Mail: amgs@outlook.de<br />
+        WhatsApp / Mobil: 0176 20282678
+      </p>
+    </div>
+  </div>
+
+  <!-- Datenschutz Modal -->
+  <div class="modal-backdrop" id="datenschutzModal" onclick="if(event.target === this) closeModal('datenschutzModal')">
+    <div class="modal">
+      <button class="modal-close" onclick="closeModal('datenschutzModal')">×</button>
+      <h3>Datenschutzerklärung</h3>
+      <p><strong>1. Verantwortlicher</strong><br />
+      Amin Muhammad</p>
+      <p><strong>2. Anfragen per WhatsApp oder E-Mail</strong><br />
+      Diese Website speichert selbst keine Formulardaten auf einem Server. Wenn Sie auf „Per WhatsApp senden“ oder „Per E-Mail senden“ klicken, werden Ihre eingegebenen Angaben direkt an Ihr eigenes WhatsApp- bzw. E-Mail-Programm übergeben, sofern Sie dort den Versand bestätigen. Die Verarbeitung erfolgt zur Bearbeitung Ihrer Anfrage gemäß Art. 6 Abs. 1 lit. b DSGVO.</p>
+      <p><strong>3. Ihre Rechte</strong><br />
+      Sie haben jederzeit das Recht auf Auskunft, Berichtigung oder Löschung Ihrer gespeicherten personenbezogenen Daten.</p>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function openModal(id) { document.getElementById(id).classList.add('open'); }
+    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
+
+    function rRect(ctx, x, y, w, h, r) {
+      ctx.beginPath();
+      ctx.moveTo(x + r, y);
+      ctx.arcTo(x + w, y, x + w, y + h, r);
+      ctx.arcTo(x + w, y + h, x, y + h, r);
+      ctx.arcTo(x, y + h, x, y, r);
+      ctx.arcTo(x, y, x + w, y, r);
+      ctx.closePath();
+    }
+
+    function createRng(seed) {
+      let s = seed;
+      return () => {
+        s = (s * 1664525 + 1013904223) % 4294967296;
+        return s / 4294967296;
+      };
+    }
+
+    function sendQuote(channel) {
+      const form = document.getElementById('quoteForm');
+      if (!form.reportValidity()) return;
+
+      const checkedServices = Array.from(document.querySelectorAll('input[name="service"]:checked')).map(el => el.value);
+      const name = document.getElementById('name').value.trim();
+      const location = document.getElementById('location').value.trim();
+      const customerType = document.getElementById('customerType').value;
+      const frequency = document.getElementById('frequency').value;
+      const details = document.getElementById('details').value.trim();
+
+      const servicesText = checkedServices.length > 0 ? checkedServices.join(', ') : 'Allgemeine Reinigung';
+
+      let msg = `Hallo A. M. Gebäudeservice,\nich möchte ein unverbindliches Angebot anfragen:\n\n`;
+      msg += `• Name: ${name}\n`;
+      msg += `• Bereich: ${customerType}\n`;
+      msg += `• Ort: ${location}\n`;
+      msg += `• Aufgaben: ${servicesText}\n`;
+      msg += `• Häufigkeit: ${frequency}\n`;
+      if (details) msg += `• Nachricht: ${details}\n`;
+
+      if (channel === 'whatsapp') {
+        window.open(`https://wa.me/4917620282678?text=${encodeURIComponent(msg)}`, '_blank', 'noopener');
+      } else {
+        const subject = encodeURIComponent(`Anfrage Reinigung – ${name} (${location})`);
+        const body = encodeURIComponent(msg);
+        window.location.href = `mailto:amgs@outlook.de?subject=${subject}&body=${body}`;
+      }
+    }
+
+    // Sauber-Symbole (Funkelnde Sterne ✨)
+    function drawSparkles(ctx, coords) {
+      coords.forEach(([x, y, s = 1]) => {
+        ctx.save();
+        const r = 13 * s;
+        const glow = ctx.createRadialGradient(x, y, 1, x, y, r * 1.5);
+        glow.addColorStop(0, 'rgba(255, 255, 255, 0.98)');
+        glow.addColorStop(0.5, 'rgba(125, 211, 252, 0.55)');
+        glow.addColorStop(1, 'rgba(255, 255, 255, 0)');
+        ctx.fillStyle = glow;
+        ctx.beginPath(); ctx.arc(x, y, r * 1.5, 0, Math.PI * 2); ctx.fill();
+
+        ctx.fillStyle = '#ffffff';
+        ctx.strokeStyle = '#0284c7';
+        ctx.lineWidth = 1.6;
+        ctx.beginPath();
+        ctx.moveTo(x, y - r);
+        ctx.quadraticCurveTo(x, y, x + r, y);
+        ctx.quadraticCurveTo(x, y, x, y + r);
+        ctx.quadraticCurveTo(x, y, x - r, y);
+        ctx.quadraticCurveTo(x, y, x, y - r);
+        ctx.fill();
+        ctx.stroke();
+        ctx.restore();
+      });
+    }
+
+    /* ==========================================================
+       GEMEINSAMES FENSTER (VOM GARTEN AUS INS ZIMMER GESCHAUT)
+       ========================================================== */
+    function drawGardenWindowScene(ctx, w, h, drawCleanBase, drawDirtyGlass) {
+      const rng = createRng(42);
+
+      if (drawCleanBase) {
+        const roomWall = ctx.createLinearGradient(0, 0, 0, h * 0.72);
+        roomWall.addColorStop(0, '#fefce8');
+        roomWall.addColorStop(1, '#f5f5f4');
+        ctx.fillStyle = roomWall;
+        ctx.fillRect(w * 0.14, h * 0.08, w * 0.72, h * 0.72);
+
+        const roomFloor = ctx.createLinearGradient(0, h * 0.65, 0, h * 0.85);
+        roomFloor.addColorStop(0, '#d97706');
+        roomFloor.addColorStop(1, '#b45309');
+        ctx.fillStyle = roomFloor;
+        ctx.fillRect(w * 0.14, h * 0.65, w * 0.72, h * 0.18);
+
+        ctx.fillStyle = '#e0f2fe';
+        ctx.beginPath();
+        ctx.moveTo(w * 0.25, h * 0.68); ctx.lineTo(w * 0.75, h * 0.68);
+        ctx.lineTo(w * 0.82, h * 0.79); ctx.lineTo(w * 0.18, h * 0.79);
+        ctx.closePath(); ctx.fill();
+
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(w * 0.42, h * 0.16, w * 0.16, h * 0.17);
+        ctx.strokeStyle = '#78350f';
+        ctx.lineWidth = 3;
+        ctx.strokeRect(w * 0.42, h * 0.16, w * 0.16, h * 0.17);
+        ctx.fillStyle = '#38bdf8';
+        ctx.fillRect(w * 0.435, h * 0.175, w * 0.13, h * 0.08);
+        ctx.fillStyle = '#22c55e';
+        ctx.fillRect(w * 0.435, h * 0.255, w * 0.13, h * 0.06);
+
+        const lampGlow = ctx.createRadialGradient(w * 0.27, h * 0.31, 4, w * 0.27, h * 0.35, w * 0.18);
+        lampGlow.addColorStop(0, 'rgba(253, 224, 71, 0.55)');
+        lampGlow.addColorStop(1, 'rgba(253, 224, 71, 0)');
+        ctx.fillStyle = lampGlow;
+        ctx.fillRect(w * 0.14, h * 0.10, w * 0.30, h * 0.50);
+
+        ctx.strokeStyle = '#475569'; ctx.lineWidth = 3;
+        ctx.beginPath(); ctx.moveTo(w * 0.26, h * 0.65); ctx.lineTo(w * 0.26, h * 0.32); ctx.stroke();
+        ctx.fillStyle = '#fef08a';
+        ctx.beginPath();
+        ctx.moveTo(w * 0.22, h * 0.33); ctx.lineTo(w * 0.30, h * 0.33);
+        ctx.lineTo(w * 0.285, h * 0.24); ctx.lineTo(w * 0.235, h * 0.24);
+        ctx.closePath(); ctx.fill();
+
+        ctx.fillStyle = '#475569';
+        rRect(ctx, w * 0.32, h * 0.45, w * 0.36, h * 0.20, 8); ctx.fill();
+        ctx.fillStyle = '#64748b';
+        rRect(ctx, w * 0.34, h * 0.54, w * 0.32, h * 0.11, 5); ctx.fill();
+        ctx.fillStyle = '#0ea5e9';
+        rRect(ctx, w * 0.35, h * 0.48, w * 0.06, h * 0.07, 4); ctx.fill();
+        ctx.fillStyle = '#f59e0b';
+        rRect(ctx, w * 0.59, h * 0.48, w * 0.06, h * 0.07, 4); ctx.fill();
+
+        ctx.fillStyle = '#92400e';
+        rRect(ctx, w * 0.40, h * 0.63, w * 0.20, h * 0.04, 3); ctx.fill();
+        ctx.fillRect(w * 0.42, h * 0.67, 5, h * 0.05);
+        ctx.fillRect(w * 0.57, h * 0.67, 5, h * 0.05);
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(w * 0.48, h * 0.60, 10, 8);
+
+        ctx.fillStyle = '#b45309';
+        ctx.fillRect(w * 0.72, h * 0.56, w * 0.06, h * 0.10);
+        ctx.fillStyle = '#15803d';
+        ctx.beginPath(); ctx.arc(w * 0.75, h * 0.52, 22, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(w * 0.72, h * 0.48, 16, 0, Math.PI * 2); ctx.fill();
+
+        ctx.fillStyle = 'rgba(226, 232, 240, 0.85)';
+        ctx.fillRect(w * 0.14, h * 0.08, w * 0.07, h * 0.70);
+        ctx.fillRect(w * 0.79, h * 0.08, w * 0.07, h * 0.70);
+
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.15)';
+        ctx.beginPath();
+        ctx.moveTo(w * 0.20, h * 0.10); ctx.lineTo(w * 0.34, h * 0.10);
+        ctx.lineTo(w * 0.18, h * 0.76); ctx.lineTo(w * 0.14, h * 0.76);
+        ctx.closePath(); ctx.fill();
+      }
+
+      if (drawDirtyGlass) {
+        ctx.save();
+        ctx.beginPath();
+        ctx.rect(w * 0.14, h * 0.10, w * 0.35, h * 0.66);
+        ctx.rect(w * 0.51, h * 0.10, w * 0.35, h * 0.66);
+        ctx.clip();
+
+        const grimeGrad = ctx.createLinearGradient(0, h * 0.1, 0, h * 0.76);
+        grimeGrad.addColorStop(0, 'rgba(148, 163, 184, 0.88)');
+        grimeGrad.addColorStop(0.5, 'rgba(100, 116, 139, 0.90)');
+        grimeGrad.addColorStop(1, 'rgba(71, 85, 105, 0.92)');
+        ctx.fillStyle = grimeGrad;
+        ctx.fillRect(0, 0, w, h);
+
+        ctx.strokeStyle = 'rgba(226, 232, 240, 0.45)';
+        ctx.lineWidth = 3;
+        for (let i = 0; i < 36; i++) {
+          const sx = w * (0.14 + rng() * 0.72);
+          const sy = h * (0.10 + rng() * 0.25);
+          ctx.beginPath();
+          ctx.moveTo(sx, sy);
+          ctx.lineTo(sx - 6 + rng() * 4, sy + h * (0.2 + rng() * 0.4));
+          ctx.stroke();
+        }
+        for (let i = 0; i < 35; i++) {
+          ctx.fillStyle = i % 2 === 0 ? 'rgba(51, 65, 85, 0.45)' : 'rgba(203, 213, 225, 0.42)';
+          ctx.beginPath();
+          ctx.ellipse(w * (0.15 + rng() * 0.70), h * (0.12 + rng() * 0.60), 10 + rng() * 16, 8 + rng() * 14, rng(), 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.restore();
+      }
+
+      if (drawCleanBase) {
+        const wallOut = ctx.createLinearGradient(0, 0, w, h);
+        wallOut.addColorStop(0, '#f1f5f9');
+        wallOut.addColorStop(1, '#e2e8f0');
+        ctx.fillStyle = wallOut;
+        ctx.fillRect(0, 0, w, h * 0.08);
+        ctx.fillRect(0, 0, w * 0.13, h);
+        ctx.fillRect(w * 0.87, 0, w * 0.13, h);
+        ctx.fillRect(0, h * 0.78, w, h * 0.22);
+
+        ctx.fillStyle = '#cbd5e1';
+        ctx.beginPath();
+        ctx.moveTo(w * 0.13, h * 0.08); ctx.lineTo(w * 0.87, h * 0.08);
+        ctx.lineTo(w * 0.85, h * 0.10); ctx.lineTo(w * 0.15, h * 0.10);
+        ctx.closePath(); ctx.fill();
+
+        ctx.strokeStyle = '#ffffff';
+        ctx.lineWidth = 12;
+        ctx.strokeRect(w * 0.14, h * 0.09, w * 0.72, h * 0.69);
+        ctx.lineWidth = 10;
+        ctx.beginPath(); ctx.moveTo(w * 0.50, h * 0.09); ctx.lineTo(w * 0.50, h * 0.78); ctx.stroke();
+
+        ctx.fillStyle = '#94a3b8';
+        ctx.beginPath();
+        ctx.moveTo(w * 0.11, h * 0.77); ctx.lineTo(w * 0.89, h * 0.77);
+        ctx.lineTo(w * 0.91, h * 0.82); ctx.lineTo(w * 0.09, h * 0.82);
+        ctx.closePath(); ctx.fill();
+        ctx.fillStyle = '#64748b';
+        ctx.fillRect(w * 0.09, h * 0.82, w * 0.82, 5);
+
+        const grass = ctx.createLinearGradient(0, h * 0.85, 0, h);
+        grass.addColorStop(0, '#22c55e');
+        grass.addColorStop(1, '#15803d');
+        ctx.fillStyle = grass;
+        ctx.fillRect(0, h * 0.88, w, h * 0.12);
+
+        ctx.fillStyle = '#16a34a';
+        [0.03, 0.07, 0.10].forEach((bx, idx) => {
+          ctx.beginPath(); ctx.arc(w * bx, h * (0.88 - idx * 0.05), 34, 0, Math.PI * 2); ctx.fill();
+        });
+        ctx.fillStyle = '#15803d';
+        [0.97, 0.93, 0.90].forEach((bx, idx) => {
+          ctx.beginPath(); ctx.arc(w * bx, h * (0.88 - idx * 0.05), 36, 0, Math.PI * 2); ctx.fill();
+        });
+
+        ctx.fillStyle = '#b45309';
+        rRect(ctx, w * 0.28, h * 0.73, w * 0.44, h * 0.07, 4); ctx.fill();
+        ctx.fillStyle = '#92400e';
+        ctx.fillRect(w * 0.27, h * 0.72, w * 0.46, 6);
+
+        for (let i = 0; i < 16; i++) {
+          const fx = w * (0.30 + i * 0.026);
+          const fy = h * (0.71 - (i % 2) * 0.02);
+          ctx.fillStyle = '#16a34a';
+          ctx.beginPath(); ctx.arc(fx, fy + 4, 11, 0, Math.PI * 2); ctx.fill();
+          ctx.fillStyle = i % 3 === 0 ? '#f43f5e' : (i % 2 === 0 ? '#facc15' : '#ec4899');
+          ctx.beginPath(); ctx.arc(fx, fy - 2, 5, 0, Math.PI * 2); ctx.fill();
+        }
+      }
+    }
+
+    /* ==========================================================
+       1. VORHER / NACHHER SZENEN
+       ========================================================== */
+    let currentBaScene = 'bath';
+    const baStage = document.getElementById('baStage');
+    const baCleanCanvas = document.getElementById('baCleanCanvas');
+    const baDirtyCanvas = document.getElementById('baDirtyCanvas');
+
+    function setBaScene(scene, btn) {
+      currentBaScene = scene;
+      document.querySelectorAll('.ba-tab').forEach(b => b.classList.remove('active'));
+      if (btn) btn.classList.add('active');
+      const captions = {
+        bath: 'Bad: Kalk am Wasserhahn, Wasserflecken im Waschbecken & Spritzer auf dem Spiegel → glänzend sauber (Wände bleiben sauber).',
+        window: 'Fenster (vom Garten aus): Schmutzige Scheibe verdeckt das Zimmer → kristallklarer Blick bis ins Wohnzimmer.',
+        room: 'Wohnbereich (schräge Ansicht): Krümel & Flecken auf Tisch, Teppich & Boden → rundum sauber.'
+      };
+      document.getElementById('baCaption').textContent = captions[scene];
+      drawBeforeAfter();
+    }
+
+    function drawRealisticBathroom(ctx, w, h, isDirty) {
+      const wallGrad = ctx.createLinearGradient(0, 0, w, h);
+      wallGrad.addColorStop(0, '#e0f2fe');
+      wallGrad.addColorStop(0.5, '#f8fafc');
+      wallGrad.addColorStop(1, '#e2e8f0');
+      ctx.fillStyle = wallGrad;
+      ctx.fillRect(0, 0, w, h);
+
+      ctx.strokeStyle = '#cbd5e1';
+      ctx.lineWidth = 1.2;
+      for (let i = 1; i < 10; i++) {
+        ctx.beginPath(); ctx.moveTo((w / 10) * i, 0); ctx.lineTo((w / 10) * i, h * 0.72); ctx.stroke();
+      }
+      for (let j = 1; j < 6; j++) {
+        ctx.beginPath(); ctx.moveTo(0, (h * 0.72 / 6) * j); ctx.lineTo(w, (h * 0.72 / 6) * j); ctx.stroke();
+      }
+
+      ctx.fillStyle = '#dbeafe';
+      ctx.beginPath();
+      ctx.moveTo(0, 0); ctx.lineTo(w * 0.12, h * 0.04); ctx.lineTo(w * 0.12, h * 0.85); ctx.lineTo(0, h);
+      ctx.closePath(); ctx.fill();
+      ctx.fillStyle = '#94a3b8';
+      ctx.fillRect(w * 0.03, h * 0.36, w * 0.06, 4);
+      ctx.fillStyle = '#38bdf8';
+      rRect(ctx, w * 0.035, h * 0.37, w * 0.05, h * 0.24, 4);
+      ctx.fill();
+
+      const lightCone = ctx.createRadialGradient(w * 0.5, h * 0.05, 8, w * 0.5, h * 0.28, w * 0.35);
+      lightCone.addColorStop(0, 'rgba(254, 249, 195, 0.55)');
+      lightCone.addColorStop(1, 'rgba(254, 249, 195, 0)');
+      ctx.fillStyle = lightCone;
+      ctx.fillRect(w * 0.15, 0, w * 0.7, h * 0.6);
+
+      ctx.fillStyle = '#475569';
+      rRect(ctx, w * 0.41, h * 0.02, w * 0.18, 9, 4); ctx.fill();
+      ctx.fillStyle = '#fef08a';
+      ctx.fillRect(w * 0.42, h * 0.035, w * 0.16, 4);
+
+      const mx = w * 0.28, my = h * 0.07, mw = w * 0.44, mh = h * 0.41;
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.18)';
+      rRect(ctx, mx + 5, my + 6, mw, mh, 10); ctx.fill();
+
+      const mirGrad = ctx.createLinearGradient(mx, my, mx + mw, my + mh);
+      mirGrad.addColorStop(0, isDirty ? '#94a3b8' : '#bae6fd');
+      mirGrad.addColorStop(0.5, isDirty ? '#cbd5e1' : '#f0f9ff');
+      mirGrad.addColorStop(1, isDirty ? '#94a3b8' : '#7dd3fc');
+      ctx.fillStyle = mirGrad;
+      rRect(ctx, mx, my, mw, mh, 8); ctx.fill();
+      ctx.strokeStyle = '#64748b'; ctx.lineWidth = 4; ctx.stroke();
+
+      ctx.save();
+      rRect(ctx, mx, my, mw, mh, 8);
+      ctx.clip();
+      ctx.fillStyle = isDirty ? 'rgba(255,255,255,0.16)' : 'rgba(255,255,255,0.62)';
+      ctx.beginPath();
+      ctx.moveTo(mx + mw * 0.12, my); ctx.lineTo(mx + mw * 0.34, my);
+      ctx.lineTo(mx + mw * 0.08, my + mh); ctx.lineTo(mx - mw * 0.05, my + mh);
+      ctx.closePath(); ctx.fill();
+      ctx.restore();
+
+      const cabGrad = ctx.createLinearGradient(0, h * 0.65, 0, h);
+      cabGrad.addColorStop(0, '#92400e');
+      cabGrad.addColorStop(0.2, '#b45309');
+      cabGrad.addColorStop(1, '#78350f');
+      ctx.fillStyle = cabGrad;
+      ctx.fillRect(w * 0.18, h * 0.67, w * 0.64, h * 0.33);
+
+      ctx.fillStyle = isDirty ? '#e2e8f0' : '#f8fafc';
+      ctx.beginPath();
+      ctx.moveTo(w * 0.16, h * 0.67); ctx.lineTo(w * 0.22, h * 0.58);
+      ctx.lineTo(w * 0.78, h * 0.58); ctx.lineTo(w * 0.84, h * 0.67);
+      ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = '#94a3b8'; ctx.lineWidth = 1.5; ctx.stroke();
+
+      ctx.strokeStyle = 'rgba(0,0,0,0.22)'; ctx.lineWidth = 2;
+      ctx.strokeRect(w * 0.22, h * 0.71, w * 0.56, h * 0.12);
+      ctx.strokeRect(w * 0.22, h * 0.85, w * 0.56, h * 0.12);
+      ctx.fillStyle = '#e2e8f0';
+      rRect(ctx, w * 0.44, h * 0.76, w * 0.12, 5, 2); ctx.fill();
+      rRect(ctx, w * 0.44, h * 0.90, w * 0.12, 5, 2); ctx.fill();
+
+      ctx.fillStyle = '#0ea5e9';
+      rRect(ctx, w * 0.23, h * 0.53, w * 0.045, h * 0.09, 6); ctx.fill();
+      ctx.fillStyle = '#cbd5e1';
+      ctx.fillRect(w * 0.246, h * 0.50, w * 0.014, h * 0.03);
+      ctx.fillRect(w * 0.246, h * 0.50, w * 0.03, 4);
+
+      ctx.fillStyle = '#ffffff';
+      rRect(ctx, w * 0.72, h * 0.54, w * 0.04, h * 0.075, 4); ctx.fill();
+      ctx.strokeStyle = '#94a3b8'; ctx.lineWidth = 1; ctx.stroke();
+      ctx.strokeStyle = '#10b981'; ctx.lineWidth = 3;
+      ctx.beginPath(); ctx.moveTo(w * 0.732, h * 0.54); ctx.lineTo(w * 0.725, h * 0.48); ctx.stroke();
+      ctx.strokeStyle = '#f59e0b';
+      ctx.beginPath(); ctx.moveTo(w * 0.745, h * 0.54); ctx.lineTo(w * 0.755, h * 0.49); ctx.stroke();
+
+      const basinGrad = ctx.createLinearGradient(0, h * 0.55, 0, h * 0.69);
+      basinGrad.addColorStop(0, '#ffffff');
+      basinGrad.addColorStop(1, isDirty ? '#cbd5e1' : '#e2e8f0');
+      ctx.fillStyle = basinGrad;
+      ctx.beginPath(); ctx.ellipse(w * 0.5, h * 0.62, w * 0.19, h * 0.065, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = '#94a3b8'; ctx.lineWidth = 2; ctx.stroke();
+
+      const bowlGrad = ctx.createRadialGradient(w * 0.5, h * 0.63, 4, w * 0.5, h * 0.625, w * 0.16);
+      bowlGrad.addColorStop(0, isDirty ? '#cbd5e1' : '#f1f5f9');
+      bowlGrad.addColorStop(0.7, isDirty ? '#e2e8f0' : '#ffffff');
+      bowlGrad.addColorStop(1, '#cbd5e1');
+      ctx.fillStyle = bowlGrad;
+      ctx.beginPath(); ctx.ellipse(w * 0.5, h * 0.625, w * 0.155, h * 0.046, 0, 0, Math.PI * 2); ctx.fill();
+
+      ctx.fillStyle = '#64748b';
+      ctx.beginPath(); ctx.ellipse(w * 0.5, h * 0.642, w * 0.02, h * 0.008, 0, 0, Math.PI * 2); ctx.fill();
+
+      const fx = w * 0.5, fy = h * 0.575;
+      const chromeGrad = ctx.createLinearGradient(fx - 14, fy, fx + 14, fy);
+      chromeGrad.addColorStop(0, isDirty ? '#64748b' : '#94a3b8');
+      chromeGrad.addColorStop(0.35, isDirty ? '#cbd5e1' : '#ffffff');
+      chromeGrad.addColorStop(1, '#475569');
+
+      ctx.fillStyle = chromeGrad;
+      ctx.beginPath(); ctx.ellipse(fx, fy, 15, 5, 0, 0, Math.PI * 2); ctx.fill();
+
+      ctx.strokeStyle = isDirty ? '#94a3b8' : '#cbd5e1';
+      ctx.lineWidth = 10;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(fx, fy);
+      ctx.lineTo(fx, fy - h * 0.075);
+      ctx.bezierCurveTo(fx, fy - h * 0.135, fx + w * 0.055, fy - h * 0.135, fx + w * 0.055, fy - h * 0.05);
+      ctx.stroke();
+
+      if (!isDirty) {
+        ctx.strokeStyle = '#ffffff';
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.moveTo(fx - 2, fy - 4);
+        ctx.lineTo(fx - 2, fy - h * 0.075);
+        ctx.bezierCurveTo(fx - 2, fy - h * 0.125, fx + w * 0.048, fy - h * 0.125, fx + w * 0.052, fy - h * 0.06);
+        ctx.stroke();
+      }
+      ctx.fillStyle = isDirty ? '#64748b' : '#e2e8f0';
+      rRect(ctx, fx - 24, fy - h * 0.05, 18, 6, 3); ctx.fill();
+
+      if (isDirty) {
+        ctx.fillStyle = 'rgba(148, 163, 184, 0.42)';
+        rRect(ctx, mx, my, mw, mh, 8); ctx.fill();
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.80)';
+        for (let i = 0; i < 26; i++) {
+          ctx.beginPath();
+          ctx.arc(mx + 20 + (i * 47 % (mw - 40)), my + 20 + (i * 31 % (mh - 40)), 2 + (i % 4), 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.fillStyle = 'rgba(226, 232, 240, 0.88)';
+        ctx.beginPath(); ctx.ellipse(fx, fy + 2, 20, 7, 0, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = 'rgba(161, 98, 7, 0.38)';
+        ctx.beginPath(); ctx.ellipse(w * 0.44, h * 0.635, w * 0.06, h * 0.018, 0.1, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.ellipse(w * 0.56, h * 0.625, w * 0.05, h * 0.015, -0.2, 0, Math.PI * 2); ctx.fill();
+        ctx.fillStyle = 'rgba(100, 116, 139, 0.34)';
+        ctx.beginPath(); ctx.arc(w * 0.28, h * 0.63, 11, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(w * 0.69, h * 0.62, 13, 0, Math.PI * 2); ctx.fill();
+      } else {
+        drawSparkles(ctx, [
+          [w * 0.38, h * 0.18, 1.0],
+          [w * 0.62, h * 0.24, 0.9],
+          [w * 0.52, h * 0.46, 0.95],
+          [w * 0.40, h * 0.61, 0.8]
+        ]);
+      }
+    }
+
+    function drawRealisticRoomPerspective(ctx, w, h, isDirty) {
+      ctx.fillStyle = '#f8fafc';
+      ctx.fillRect(0, 0, w, h * 0.42);
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, h * 0.39, w, h * 0.03);
+
+      const flGrad = ctx.createLinearGradient(0, h * 0.42, 0, h);
+      flGrad.addColorStop(0, isDirty ? '#e7e5e4' : '#fef3c7');
+      flGrad.addColorStop(1, isDirty ? '#d6d3d1' : '#fde68a');
+      ctx.fillStyle = flGrad;
+      ctx.fillRect(0, h * 0.42, w, h * 0.58);
+
+      ctx.strokeStyle = 'rgba(120, 53, 15, 0.18)';
+      ctx.lineWidth = 1.5;
+      for (let i = -3; i <= 10; i++) {
+        ctx.beginPath();
+        ctx.moveTo(w * 0.5 + i * (w * 0.09), h * 0.42);
+        ctx.lineTo(w * 0.5 + i * (w * 0.22), h);
+        ctx.stroke();
+      }
+
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.18)';
+      ctx.beginPath();
+      ctx.moveTo(w * 0.22, h * 0.62); ctx.lineTo(w * 0.80, h * 0.62);
+      ctx.lineTo(w * 0.92, h * 0.92); ctx.lineTo(w * 0.10, h * 0.92);
+      ctx.closePath(); ctx.fill();
+
+      ctx.fillStyle = isDirty ? '#cbd5e1' : '#e0f2fe';
+      ctx.beginPath();
+      ctx.moveTo(w * 0.22, h * 0.61); ctx.lineTo(w * 0.80, h * 0.61);
+      ctx.lineTo(w * 0.92, h * 0.91); ctx.lineTo(w * 0.10, h * 0.91);
+      ctx.closePath(); ctx.fill();
+      ctx.strokeStyle = '#0284c7';
+      ctx.lineWidth = 4;
+      ctx.stroke();
+
+      ctx.fillStyle = 'rgba(15, 23, 42, 0.24)';
+      ctx.beginPath(); ctx.ellipse(w * 0.5, h * 0.72, w * 0.24, h * 0.06, 0, 0, Math.PI * 2); ctx.fill();
+
+      ctx.fillStyle = '#78350f';
+      ctx.fillRect(w * 0.29, h * 0.46, 12, h * 0.26);
+      ctx.fillRect(w * 0.69, h * 0.46, 12, h * 0.26);
+      ctx.fillRect(w * 0.34, h * 0.38, 10, h * 0.24);
+      ctx.fillRect(w * 0.64, h * 0.38, 10, h * 0.24);
+
+      const tblGrad = ctx.createLinearGradient(0, h * 0.30, 0, h * 0.48);
+      tblGrad.addColorStop(0, isDirty ? '#b45309' : '#f59e0b');
+      tblGrad.addColorStop(1, isDirty ? '#92400e' : '#d97706');
+      ctx.fillStyle = tblGrad;
+      ctx.beginPath();
+      ctx.moveTo(w * 0.30, h * 0.30); ctx.lineTo(w * 0.70, h * 0.30);
+      ctx.lineTo(w * 0.78, h * 0.46); ctx.lineTo(w * 0.22, h * 0.46);
+      ctx.closePath(); ctx.fill();
+
+      ctx.fillStyle = '#78350f';
+      ctx.fillRect(w * 0.22, h * 0.46, w * 0.56, 10);
+
+      if (isDirty) {
+        ctx.strokeStyle = 'rgba(69, 26, 3, 0.75)';
+        ctx.lineWidth = 4;
+        ctx.beginPath(); ctx.ellipse(w * 0.42, h * 0.38, 18, 9, 0, 0, Math.PI * 2); ctx.stroke();
+        ctx.beginPath(); ctx.ellipse(w * 0.60, h * 0.41, 14, 7, 0, 0, Math.PI * 2); ctx.stroke();
+
+        ctx.fillStyle = '#475569';
+        for (let i = 0; i < 40; i++) {
+          ctx.beginPath();
+          ctx.arc(w * (0.2 + (i * 0.017)), h * (0.65 + (i % 5) * 0.045), 2.5, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        ctx.fillStyle = 'rgba(68, 64, 60, 0.58)';
+        ctx.beginPath(); ctx.ellipse(w * 0.12, h * 0.70, 16, 8, -0.3, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.ellipse(w * 0.88, h * 0.64, 16, 8, 0.2, 0, Math.PI * 2); ctx.fill();
+      } else {
+        drawSparkles(ctx, [[w * 0.48, h * 0.36, 1], [w * 0.52, h * 0.76, 1.05], [w * 0.84, h * 0.72, 0.9]]);
+      }
+    }
+
+    function drawBeforeAfter() {
+      const rect = baStage.getBoundingClientRect();
+      if (!rect.width) return;
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = rect.width;
+      const h = rect.height;
+
+      [baCleanCanvas, baDirtyCanvas].forEach(c => {
+        c.width = w * dpr;
+        c.height = h * dpr;
+      });
+
+      const cc = baCleanCanvas.getContext('2d');
+      const dc = baDirtyCanvas.getContext('2d');
+      cc.setTransform(dpr, 0, 0, dpr, 0, 0);
+      dc.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      if (currentBaScene === 'bath') {
+        drawRealisticBathroom(cc, w, h, false);
+        drawRealisticBathroom(dc, w, h, true);
+      } else if (currentBaScene === 'window') {
+        drawGardenWindowScene(cc, w, h, true, false);
+        drawSparkles(cc, [[w * 0.30, h * 0.24, 1.05], [w * 0.68, h * 0.28, 1.05]]);
+        drawGardenWindowScene(dc, w, h, true, true);
+      } else {
+        drawRealisticRoomPerspective(cc, w, h, false);
+        drawRealisticRoomPerspective(dc, w, h, true);
+      }
+    }
+
+    let baDragging = false;
+    function updateBaSlider(clientX) {
+      const rect = baStage.getBoundingClientRect();
+      let pct = ((clientX - rect.left) / rect.width) * 100;
+      pct = Math.max(4, Math.min(96, pct));
+      baStage.style.setProperty('--pos', pct + '%');
+    }
+
+    baStage.addEventListener('pointerdown', (e) => {
+      baDragging = true;
+      baStage.setPointerCapture(e.pointerId);
+      updateBaSlider(e.clientX);
+    });
+    baStage.addEventListener('pointermove', (e) => { if (baDragging) updateBaSlider(e.clientX); });
+    baStage.addEventListener('pointerup', () => { baDragging = false; });
+    baStage.addEventListener('pointercancel', () => { baDragging = false; });
+
+    /* ==========================================================
+       2. INTERAKTIVES PUTZ-SPIEL (TISCH, TEPPICH, BODEN, HAUSFENSTER)
+       ========================================================== */
+    let selectedTool = 'spray';
+    let isDraggingFromTray = false;
+    let isRubbingCard = null;
+    const floatingTool = document.getElementById('floatingTool');
+
+    const toolSvgs = {
+      spray: `<svg width="46" height="46" viewBox="0 0 36 36" fill="none"><rect x="12" y="13" width="12" height="19" rx="4" fill="#0ea5e9"/><rect x="15" y="7" width="6" height="6" rx="1" fill="#0369a1"/><path d="M13 7h11l3 3h-5v-1h-9V7z" fill="#0b2545"/><path d="M12 19h12v5H12z" fill="#e0f2fe"/></svg>`,
+      vacuum: `<svg width="46" height="46" viewBox="0 0 36 36" fill="none"><ellipse cx="14" cy="24" rx="8" ry="6" fill="#334155"/><circle cx="10" cy="27" r="3.5" fill="#0ea5e9"/><path d="M19 21c3-4 4-9 6-14" stroke="#0b2545" stroke-width="3" stroke-linecap="round"/><rect x="22" y="25" width="10" height="4" rx="1.5" fill="#0284c7"/><path d="M25 7l2 18" stroke="#64748b" stroke-width="2.5" stroke-linecap="round"/></svg>`,
+      mop: `<svg width="46" height="46" viewBox="0 0 36 36" fill="none"><line x1="18" y1="3" x2="18" y2="23" stroke="#92400e" stroke-width="3" stroke-linecap="round"/><rect x="9" y="22" width="18" height="4" rx="2" fill="#0284c7"/><path d="M8 26h20l2 6H6l2-6z" fill="#bae6fd"/></svg>`,
+      window: `<svg width="46" height="46" viewBox="0 0 36 36" fill="none"><rect x="5" y="7" width="26" height="5" rx="2" fill="#0284c7"/><rect x="6" y="11" width="24" height="3" rx="1" fill="#0b2545"/><line x1="18" y1="14" x2="18" y2="30" stroke="#475569" stroke-width="4" stroke-linecap="round"/><line x1="18" y1="22" x2="18" y2="30" stroke="#0ea5e9" stroke-width="5" stroke-linecap="round"/></svg>`
+    };
+
+    function selectTool(toolName) {
+      selectedTool = toolName;
+      document.querySelectorAll('.tool-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.tool === toolName);
+      });
+    }
+
+    document.querySelectorAll('.tool-btn').forEach(btn => {
+      btn.addEventListener('pointerdown', (e) => {
+        e.preventDefault();
+        selectTool(btn.dataset.tool);
+        isDraggingFromTray = true;
+        floatingTool.innerHTML = toolSvgs[selectedTool];
+        floatingTool.style.left = e.clientX + 'px';
+        floatingTool.style.top = e.clientY + 'px';
+        floatingTool.classList.add('visible');
+      });
+    });
+
+    const cardsConfig = ['table', 'carpet', 'floor', 'window'];
+    const initialDirtyCount = { table: 1, carpet: 1, floor: 1, window: 1 };
+    const cardSparkleDrawn = { table: false, carpet: false, floor: false, window: false };
+    const toastTimers = {};
+    const checkTimers = {};
+
+    function countDirtyPixels(canvas) {
+      const ctx = canvas.getContext('2d');
+      const data = ctx.getImageData(0, 0, canvas.width, canvas.height).data;
+      let count = 0;
+      for (let i = 3; i < data.length; i += 48) {
+        if (data[i] > 35) count++;
+      }
+      return Math.max(count, 1);
+    }
+
+    function drawCleanAndDirtyCard(type) {
+      const box = document.getElementById('box-' + type);
+      const cleanC = document.getElementById('clean-' + type);
+      const dirtyC = document.getElementById('dirty-' + type);
+      const rect = box.getBoundingClientRect();
+      if (!rect.width) return;
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = rect.width;
+      const h = rect.height;
+
+      [cleanC, dirtyC].forEach(c => {
+        c.width = w * dpr;
+        c.height = h * dpr;
+      });
+
+      const cc = cleanC.getContext('2d');
+      const dc = dirtyC.getContext('2d');
+      cc.setTransform(dpr, 0, 0, dpr, 0, 0);
+      dc.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      cc.clearRect(0, 0, w, h);
+      dc.clearRect(0, 0, w, h);
+      cardSparkleDrawn[type] = false;
+
+      if (type === 'table') {
+        const wallG = cc.createLinearGradient(0, 0, 0, h * 0.45);
+        wallG.addColorStop(0, '#f1f5f9');
+        wallG.addColorStop(1, '#e2e8f0');
+        cc.fillStyle = wallG;
+        cc.fillRect(0, 0, w, h * 0.45);
+        cc.fillStyle = '#ffffff';
+        cc.fillRect(0, h * 0.42, w, h * 0.03);
+
+        cc.fillStyle = '#fef3c7';
+        cc.fillRect(0, h * 0.45, w, h * 0.55);
+        cc.strokeStyle = 'rgba(180, 83, 9, 0.16)';
+        cc.lineWidth = 1.5;
+        for (let i = -2; i <= 8; i++) {
+          cc.beginPath();
+          cc.moveTo(w * 0.5 + i * (w * 0.1), h * 0.45);
+          cc.lineTo(w * 0.5 + i * (w * 0.24), h);
+          cc.stroke();
+        }
+
+        cc.fillStyle = 'rgba(15, 23, 42, 0.22)';
+        cc.beginPath(); cc.ellipse(w * 0.5, h * 0.80, w * 0.34, h * 0.09, 0, 0, Math.PI * 2); cc.fill();
+
+        cc.fillStyle = '#78350f';
+        cc.fillRect(w * 0.16, h * 0.55, 11, h * 0.30);
+        cc.fillRect(w * 0.81, h * 0.55, 11, h * 0.30);
+        cc.fillRect(w * 0.25, h * 0.38, 9, h * 0.28);
+        cc.fillRect(w * 0.73, h * 0.38, 9, h * 0.28);
+
+        const tablePath = () => {
+          cc.beginPath();
+          cc.moveTo(w * 0.20, h * 0.26);
+          cc.lineTo(w * 0.80, h * 0.26);
+          cc.lineTo(w * 0.92, h * 0.60);
+          cc.lineTo(w * 0.08, h * 0.60);
+          cc.closePath();
+        };
+
+        const woodGrad = cc.createLinearGradient(w * 0.1, h * 0.25, w * 0.9, h * 0.62);
+        woodGrad.addColorStop(0, '#f59e0b');
+        woodGrad.addColorStop(0.5, '#d97706');
+        woodGrad.addColorStop(1, '#b45309');
+        cc.fillStyle = woodGrad;
+        tablePath();
+        cc.fill();
+
+        cc.save();
+        tablePath();
+        cc.clip();
+        cc.strokeStyle = 'rgba(120, 53, 15, 0.22)';
+        cc.lineWidth = 2;
+        for (let y = h * 0.28; y < h * 0.60; y += 11) {
+          cc.beginPath();
+          cc.moveTo(0, y);
+          cc.bezierCurveTo(w * 0.3, y - 4, w * 0.7, y + 4, w, y);
+          cc.stroke();
+        }
+        cc.fillStyle = 'rgba(255, 255, 255, 0.20)';
+        cc.beginPath();
+        cc.moveTo(w * 0.26, h * 0.26); cc.lineTo(w * 0.44, h * 0.26);
+        cc.lineTo(w * 0.28, h * 0.60); cc.lineTo(w * 0.12, h * 0.60);
+        cc.closePath(); cc.fill();
+        cc.restore();
+
+        cc.fillStyle = '#92400e';
+        cc.fillRect(w * 0.08, h * 0.60, w * 0.84, 12);
+
+        cc.fillStyle = '#0ea5e9';
+        rRect(cc, w * 0.68, h * 0.21, 16, 22, 5); cc.fill();
+        cc.fillStyle = '#16a34a';
+        cc.beginPath(); cc.arc(w * 0.70, h * 0.18, 9, 0, Math.PI * 2); cc.fill();
+
+        dc.save();
+        dc.beginPath();
+        dc.moveTo(w * 0.20, h * 0.26); dc.lineTo(w * 0.80, h * 0.26);
+        dc.lineTo(w * 0.92, h * 0.60); dc.lineTo(w * 0.08, h * 0.60);
+        dc.closePath(); dc.clip();
+
+        dc.fillStyle = 'rgba(226, 232, 240, 0.55)';
+        dc.fillRect(0, 0, w, h);
+
+        dc.strokeStyle = 'rgba(69, 26, 3, 0.78)';
+        dc.lineWidth = 4.5;
+        dc.beginPath(); dc.ellipse(w * 0.34, h * 0.42, 22, 11, 0, 0, Math.PI * 2); dc.stroke();
+        dc.beginPath(); dc.ellipse(w * 0.58, h * 0.48, 19, 9.5, 0.1, 0, Math.PI * 2); dc.stroke();
+        dc.beginPath(); dc.ellipse(w * 0.45, h * 0.33, 15, 7, -0.1, 0, Math.PI * 2); dc.stroke();
+
+        dc.fillStyle = 'rgba(87, 83, 78, 0.65)';
+        for (let i = 0; i < 40; i++) {
+          dc.beginPath();
+          dc.arc(w * 0.15 + (i * 53 % (w * 0.7)), h * 0.29 + (i * 29 % (h * 0.28)), 2.5 + (i % 4), 0, Math.PI * 2);
+          dc.fill();
+        }
+        dc.restore();
+
+      } else if (type === 'carpet') {
+        cc.fillStyle = '#f1f5f9';
+        cc.fillRect(0, 0, w, h * 0.22);
+        cc.fillStyle = '#ffffff';
+        cc.fillRect(0, h * 0.19, w, h * 0.03);
+
+        const floorG = cc.createLinearGradient(0, h * 0.22, 0, h);
+        floorG.addColorStop(0, '#fde68a');
+        floorG.addColorStop(1, '#fcd34d');
+        cc.fillStyle = floorG;
+        cc.fillRect(0, h * 0.22, w, h * 0.78);
+
+        cc.strokeStyle = 'rgba(146, 64, 14, 0.22)';
+        cc.lineWidth = 1.5;
+        for (let i = -3; i <= 10; i++) {
+          cc.beginPath();
+          cc.moveTo(w * 0.5 + i * (w * 0.1), h * 0.22);
+          cc.lineTo(w * 0.5 + i * (w * 0.22), h);
+          cc.stroke();
+        }
+
+        cc.fillStyle = '#334155';
+        rRect(cc, w * 0.24, h * 0.08, w * 0.52, h * 0.18, 10);
+        cc.fill();
+
+        const carpetPath = (offsetY = 0) => {
+          cc.beginPath();
+          cc.moveTo(w * 0.22, h * 0.34 + offsetY);
+          cc.lineTo(w * 0.78, h * 0.34 + offsetY);
+          cc.lineTo(w * 0.94, h * 0.88 + offsetY);
+          cc.lineTo(w * 0.06, h * 0.88 + offsetY);
+          cc.closePath();
+        };
+
+        cc.fillStyle = 'rgba(15, 23, 42, 0.22)';
+        carpetPath(6); cc.fill();
+
+        const rugG = cc.createLinearGradient(0, h * 0.34, 0, h * 0.88);
+        rugG.addColorStop(0, '#bae6fd');
+        rugG.addColorStop(1, '#e0f2fe');
+        cc.fillStyle = rugG;
+        carpetPath(0); cc.fill();
+
+        cc.save();
+        carpetPath(0);
+        cc.clip();
+        cc.strokeStyle = 'rgba(2, 132, 199, 0.18)';
+        cc.lineWidth = 1.5;
+        for (let y = h * 0.36; y < h * 0.88; y += 9) {
+          cc.beginPath(); cc.moveTo(0, y); cc.lineTo(w, y); cc.stroke();
+        }
+        cc.restore();
+
+        cc.strokeStyle = '#0284c7';
+        cc.lineWidth = 4;
+        carpetPath(0); cc.stroke();
+
+        dc.save();
+        dc.beginPath();
+        dc.moveTo(w * 0.22, h * 0.34); dc.lineTo(w * 0.78, h * 0.34);
+        dc.lineTo(w * 0.94, h * 0.88); dc.lineTo(w * 0.06, h * 0.88);
+        dc.closePath(); dc.clip();
+
+        dc.fillStyle = 'rgba(100, 116, 139, 0.5)';
+        dc.fillRect(0, 0, w, h);
+
+        for (let i = 0; i < 110; i++) {
+          dc.fillStyle = i % 3 === 0 ? '#78350f' : (i % 2 === 0 ? '#334155' : '#ca8a04');
+          dc.beginPath();
+          dc.arc(w * 0.10 + (i * 47 % (w * 0.80)), h * 0.36 + (i * 31 % (h * 0.50)), 2.2 + (i % 4), 0, Math.PI * 2);
+          dc.fill();
+        }
+        dc.restore();
+
+      } else if (type === 'floor') {
+        cc.fillStyle = '#e2e8f0';
+        cc.fillRect(0, 0, w, h * 0.26);
+        cc.fillStyle = '#cbd5e1';
+        cc.fillRect(w * 0.68, h * 0.02, w * 0.18, h * 0.24);
+        cc.fillStyle = '#94a3b8';
+        cc.fillRect(w * 0.70, h * 0.04, w * 0.14, h * 0.22);
+        cc.fillStyle = '#ffffff';
+        cc.fillRect(0, h * 0.23, w, h * 0.03);
+
+        const tileG = cc.createLinearGradient(0, h * 0.26, 0, h);
+        tileG.addColorStop(0, '#f1f5f9');
+        tileG.addColorStop(1, '#ffffff');
+        cc.fillStyle = tileG;
+        cc.fillRect(0, h * 0.26, w, h * 0.74);
+
+        cc.strokeStyle = '#cbd5e1';
+        cc.lineWidth = 2;
+        for (let i = -3; i <= 9; i++) {
+          cc.beginPath();
+          cc.moveTo(w * 0.5 + i * (w * 0.12), h * 0.26);
+          cc.lineTo(w * 0.5 + i * (w * 0.28), h);
+          cc.stroke();
+        }
+        [0.32, 0.41, 0.53, 0.68, 0.86].forEach(ry => {
+          cc.beginPath(); cc.moveTo(0, h * ry); cc.lineTo(w, h * ry); cc.stroke();
+        });
+
+        cc.fillStyle = 'rgba(254, 249, 195, 0.45)';
+        cc.beginPath();
+        cc.moveTo(w * 0.70, h * 0.26); cc.lineTo(w * 0.84, h * 0.26);
+        cc.lineTo(w * 0.96, h); cc.lineTo(w * 0.52, h);
+        cc.closePath(); cc.fill();
+
+        dc.save();
+        dc.beginPath(); dc.rect(0, h * 0.26, w, h * 0.74); dc.clip();
+
+        dc.fillStyle = 'rgba(148, 163, 184, 0.42)';
+        dc.fillRect(0, h * 0.26, w, h * 0.74);
+
+        const prints = [
+          [0.24, 0.45, -0.35, 0.8],
+          [0.42, 0.54, -0.20, 0.9],
+          [0.62, 0.48, 0.25, 0.85],
+          [0.35, 0.76, -0.15, 1.05],
+          [0.68, 0.74, 0.18, 1.05],
+          [0.52, 0.88, -0.05, 1.15]
+        ];
+        dc.fillStyle = 'rgba(87, 83, 78, 0.74)';
+        prints.forEach(([px, py, rot, sc]) => {
+          dc.save();
+          dc.translate(w * px, h * py);
+          dc.rotate(rot);
+          dc.scale(sc, sc);
+          dc.beginPath(); dc.ellipse(6, 0, 15, 8.5, 0, 0, Math.PI * 2); dc.fill();
+          dc.beginPath(); dc.ellipse(-14, 0, 7, 7.5, 0, 0, Math.PI * 2); dc.fill();
+          dc.restore();
+        });
+
+        dc.fillStyle = 'rgba(120, 53, 15, 0.48)';
+        for (let i = 0; i < 28; i++) {
+          dc.beginPath();
+          dc.arc((i * 79 % (w - 20)) + 10, h * 0.30 + (i * 43 % (h * 0.65)), 3 + (i % 6), 0, Math.PI * 2);
+          dc.fill();
+        }
+        dc.restore();
+
+      } else if (type === 'window') {
+        drawGardenWindowScene(cc, w, h, true, false);
+        drawGardenWindowScene(dc, w, h, false, true);
+      }
+
+      initialDirtyCount[type] = countDirtyPixels(dirtyC);
+      updateProgressUI(type, 0);
+      document.getElementById('done-' + type).classList.remove('show');
+    }
+
+    function addCleanSparklesToCard(type) {
+      if (cardSparkleDrawn[type]) return;
+      cardSparkleDrawn[type] = true;
+      const box = document.getElementById('box-' + type);
+      const cleanC = document.getElementById('clean-' + type);
+      const rect = box.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const w = rect.width;
+      const h = rect.height;
+      const cc = cleanC.getContext('2d');
+      cc.save();
+      cc.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      if (type === 'table') {
+        drawSparkles(cc, [[w * 0.30, h * 0.42, 1.15], [w * 0.52, h * 0.36, 1.25], [w * 0.70, h * 0.48, 1.05]]);
+      } else if (type === 'carpet') {
+        drawSparkles(cc, [[w * 0.32, h * 0.56, 1.15], [w * 0.54, h * 0.46, 1.25], [w * 0.68, h * 0.68, 1.05]]);
+      } else if (type === 'floor') {
+        drawSparkles(cc, [[w * 0.28, h * 0.48, 1.15], [w * 0.56, h * 0.62, 1.25], [w * 0.72, h * 0.44, 1.05]]);
+      } else if (type === 'window') {
+        drawSparkles(cc, [[w * 0.26, h * 0.24, 1.3], [w * 0.36, h * 0.56, 1.15], [w * 0.66, h * 0.28, 1.3], [w * 0.74, h * 0.56, 1.15]]);
+      }
+      cc.restore();
+    }
+
+    function resetCleanCard(type) {
+      drawCleanAndDirtyCard(type);
+    }
+
+    function showWrongToast(type) {
+      const toast = document.getElementById('toast-' + type);
+      toast.classList.add('show');
+      clearTimeout(toastTimers[type]);
+      toastTimers[type] = setTimeout(() => toast.classList.remove('show'), 1800);
+    }
+
+    function wipeAt(type, clientX, clientY) {
+      const box = document.getElementById('box-' + type);
+      const accepts = box.dataset.accepts;
+      if (selectedTool !== accepts) {
+        showWrongToast(type);
+        return;
+      }
+
+      const dirtyC = document.getElementById('dirty-' + type);
+      const rect = box.getBoundingClientRect();
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const x = clientX - rect.left;
+      const y = clientY - rect.top;
+
+      const ctx = dirtyC.getContext('2d');
+      ctx.save();
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.globalCompositeOperation = 'destination-out';
+
+      const radius = type === 'window' ? 38 : 28;
+      const grad = ctx.createRadialGradient(x, y, radius * 0.35, x, y, radius);
+      grad.addColorStop(0, 'rgba(0,0,0,1)');
+      grad.addColorStop(1, 'rgba(0,0,0,0)');
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(x, y, radius, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+
+      if (!checkTimers[type]) {
+        checkTimers[type] = setTimeout(() => {
+          checkCleanProgress(type);
+          checkTimers[type] = null;
+        }, 120);
+      }
+    }
+
+    function checkCleanProgress(type) {
+      const dirtyC = document.getElementById('dirty-' + type);
+      const currentCount = countDirtyPixels(dirtyC);
+      const initial = initialDirtyCount[type] || 1;
+      let pct = Math.max(0, Math.round(((initial - currentCount) / initial) * 100));
+
+      if (pct >= 84) {
+        pct = 100;
+        const ctx = dirtyC.getContext('2d');
+        ctx.clearRect(0, 0, dirtyC.width, dirtyC.height);
+        addCleanSparklesToCard(type);
+        document.getElementById('done-' + type).classList.add('show');
+      }
+      updateProgressUI(type, pct);
+    }
+
+    function updateProgressUI(type, pct) {
+      document.getElementById('prog-' + type).style.width = pct + '%';
+      document.getElementById('pct-' + type).textContent = pct + '%';
+    }
+
+    cardsConfig.forEach(type => {
+      const box = document.getElementById('box-' + type);
+      box.addEventListener('pointerdown', (e) => {
+        e.preventDefault();
+        isRubbingCard = type;
+        floatingTool.innerHTML = toolSvgs[selectedTool];
+        floatingTool.style.left = e.clientX + 'px';
+        floatingTool.style.top = e.clientY + 'px';
+        floatingTool.classList.add('visible');
+        wipeAt(type, e.clientX, e.clientY);
+      });
+    });
+
+    window.addEventListener('pointermove', (e) => {
+      if (!isDraggingFromTray && !isRubbingCard) return;
+
+      floatingTool.style.left = e.clientX + 'px';
+      floatingTool.style.top = e.clientY + 'px';
+
+      cardsConfig.forEach(type => {
+        const rect = document.getElementById('box-' + type).getBoundingClientRect();
+        if (e.clientX >= rect.left && e.clientX <= rect.right && e.clientY >= rect.top && e.clientY <= rect.bottom) {
+          wipeAt(type, e.clientX, e.clientY);
+        }
+      });
+    });
+
+    function stopToolDrag() {
+      isDraggingFromTray = false;
+      isRubbingCard = null;
+      floatingTool.classList.remove('visible');
+    }
+
+    window.addEventListener('pointerup', stopToolDrag);
+    window.addEventListener('pointercancel', stopToolDrag);
+
+    let lastWinWidth = window.innerWidth;
+    function initAllCanvases() {
+      drawBeforeAfter();
+      cardsConfig.forEach(type => drawCleanAndDirtyCard(type));
+    }
+
+    window.addEventListener('load', initAllCanvases);
+    window.addEventListener('resize', () => {
+      if (Math.abs(window.innerWidth - lastWinWidth) > 12) {
+        lastWinWidth = window.innerWidth;
+        initAllCanvases();
+      }
+    });
+  </script>
+</body>
+</html>
